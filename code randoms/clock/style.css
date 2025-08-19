@@ -1,0 +1,28 @@
+body {
+	color: red;
+	background: #232524;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 5px;
+}
+
+.container {
+    display: flex;
+	flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.clock {
+	margin: 10rem 0 0 0 ;
+    width: 1000px;
+    height: 250px;
+	color: red;
+	border: 2px solid grey;
+	font-size: 200px;
+	text-align: center;
+	padding: 10px;
+    border-radius: 10px;
+}
